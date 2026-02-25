@@ -1,0 +1,7 @@
+Minimum clearance: 0.5
+Maximum clearance: 1.0
+Average clearance: 0.5
+Path length: 5.0
+Smoothness: 10.0
+Sharp turns: 1.0
+Maximum angle: 15.0

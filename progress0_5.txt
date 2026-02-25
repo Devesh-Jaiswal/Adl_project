@@ -1,0 +1,51 @@
+Processing file: data/SceneWaves_Lines6_1Obstacles.txt
+Successfully processed SceneWaves_Lines6_1Obstacles.txt #2
+Successfully processed SceneWaves_Lines6_1Obstacles.txt #3
+Successfully processed SceneWaves_Lines6_1Obstacles.txt #4
+Successfully processed SceneWaves_Lines6_1Obstacles.txt #5
+Successfully processed SceneWaves_Lines6_1Obstacles.txt #6
+Successfully processed SceneWaves_Lines6_1Obstacles.txt #7
+Successfully processed SceneWaves_Lines6_1Obstacles.txt #8
+Successfully processed SceneWaves_Lines6_1Obstacles.txt #9
+Processing file: data/SceneRings_Gap8_14Obstacles.txt
+Successfully processed SceneRings_Gap8_14Obstacles.txt #2
+Successfully processed SceneRings_Gap8_14Obstacles.txt #3
+Successfully processed SceneRings_Gap8_14Obstacles.txt #4
+Successfully processed SceneRings_Gap8_14Obstacles.txt #5
+Successfully processed SceneRings_Gap8_14Obstacles.txt #6
+Successfully processed SceneRings_Gap8_14Obstacles.txt #7
+Successfully processed SceneRings_Gap8_14Obstacles.txt #8
+Successfully processed SceneRings_Gap8_14Obstacles.txt #9
+Processing file: data/SceneWaves_Lines10_25Obstacles.txt
+Successfully processed SceneWaves_Lines10_25Obstacles.txt #0
+Successfully processed SceneWaves_Lines10_25Obstacles.txt #1
+Successfully processed SceneWaves_Lines10_25Obstacles.txt #2
+Successfully processed SceneWaves_Lines10_25Obstacles.txt #3
+Successfully processed SceneWaves_Lines10_25Obstacles.txt #4
+Successfully processed SceneWaves_Lines10_25Obstacles.txt #5
+Successfully processed SceneWaves_Lines10_25Obstacles.txt #6
+Successfully processed SceneWaves_Lines10_25Obstacles.txt #7
+Successfully processed SceneWaves_Lines10_25Obstacles.txt #8
+Successfully processed SceneWaves_Lines10_25Obstacles.txt #9
+Processing file: data/SceneWaves_Lines5_5Obstacles.txt
+Successfully processed SceneWaves_Lines5_5Obstacles.txt #0
+Successfully processed SceneWaves_Lines5_5Obstacles.txt #1
+Successfully processed SceneWaves_Lines5_5Obstacles.txt #2
+Successfully processed SceneWaves_Lines5_5Obstacles.txt #3
+Successfully processed SceneWaves_Lines5_5Obstacles.txt #4
+Successfully processed SceneWaves_Lines5_5Obstacles.txt #5
+Successfully processed SceneWaves_Lines5_5Obstacles.txt #6
+Successfully processed SceneWaves_Lines5_5Obstacles.txt #7
+Successfully processed SceneWaves_Lines5_5Obstacles.txt #8
+Successfully processed SceneWaves_Lines5_5Obstacles.txt #9
+Processing file: data/SceneRings_Gap4_6Obstacles.txt
+Successfully processed SceneRings_Gap4_6Obstacles.txt #0
+Successfully processed SceneRings_Gap4_6Obstacles.txt #1
+Successfully processed SceneRings_Gap4_6Obstacles.txt #2
+Successfully processed SceneRings_Gap4_6Obstacles.txt #3
+Successfully processed SceneRings_Gap4_6Obstacles.txt #4
+Successfully processed SceneRings_Gap4_6Obstacles.txt #5
+Successfully processed SceneRings_Gap4_6Obstacles.txt #6
+Successfully processed SceneRings_Gap4_6Obstacles.txt #7
+Successfully processed SceneRings_Gap4_6Obstacles.txt #8
+Successfully processed SceneRings_Gap4_6Obstacles.txt #9

@@ -1,0 +1,5 @@
+Processing file: data/SceneWaves_Lines6_1Obstacles.txt
+Processing file: data/SceneWaves_Lines6_1Obstacles.txt
+Processing file: data/SceneWaves_Lines6_1Obstacles.txt
+Successfully processed SceneWaves_Lines6_1Obstacles.txt #0
+Successfully processed SceneWaves_Lines6_1Obstacles.txt #1

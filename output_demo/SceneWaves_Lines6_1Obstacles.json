@@ -1,0 +1,1965 @@
+[
+    {
+        "Path 1": {
+            "file": "SceneWaves_Lines6_1Obstacles.txt",
+            "id": 0,
+            "metrics": {
+                "Minimum clearance": 1.2324079316013827,
+                "Maximum clearance": 9.881216779834658,
+                "Average clearance": 3.05670000780852,
+                "Path length": 180.42126150337833,
+                "Smoothness": 567.836960350806,
+                "Sharp turns": 0,
+                "Maximum angle": 71.78520895857744
+            },
+            "path": [
+                [
+                    -36.6031,
+                    -36.4332
+                ],
+                [
+                    -3.65287,
+                    -32.0902
+                ],
+                [
+                    10.1316,
+                    -28.6379
+                ],
+                [
+                    11.0816,
+                    -27.9789
+                ],
+                [
+                    10.1206,
+                    -24.7416
+                ],
+                [
+                    -17.1139,
+                    -16.0276
+                ],
+                [
+                    -23.5823,
+                    -13.7052
+                ],
+                [
+                    -25.8249,
+                    -5.68127
+                ],
+                [
+                    -23.8593,
+                    0.800513
+                ],
+                [
+                    -20.3657,
+                    7.81563
+                ],
+                [
+                    -12.3017,
+                    14.0701
+                ],
+                [
+                    0.986057,
+                    11.7649
+                ],
+                [
+                    3.58514,
+                    13.3144
+                ],
+                [
+                    5.1402,
+                    18.181
+                ],
+                [
+                    15.9249,
+                    24.3981
+                ],
+                [
+                    16.5125,
+                    29.3027
+                ],
+                [
+                    36.0982,
+                    36.363
+                ]
+            ]
+        },
+        "Path 2": {
+            "file": "SceneWaves_Lines6_1Obstacles.txt",
+            "id": 1,
+            "metrics": {
+                "Minimum clearance": 1.6182317176432832,
+                "Maximum clearance": 9.881216779834658,
+                "Average clearance": 3.5140349548070806,
+                "Path length": 188.35819425191522,
+                "Smoothness": 603.6781245852155,
+                "Sharp turns": 1,
+                "Maximum angle": 102.717104028352
+            },
+            "path": [
+                [
+                    -36.6031,
+                    -36.4332
+                ],
+                [
+                    13.9266,
+                    -32.6036
+                ],
+                [
+                    11.4929,
+                    -24.6687
+                ],
+                [
+                    -19.2154,
+                    -15.645
+                ],
+                [
+                    -23.6857,
+                    -12.6701
+                ],
+                [
+                    -25.81,
+                    -5.68658
+                ],
+                [
+                    -20.3946,
+                    9.7758
+                ],
+                [
+                    3.63924,
+                    13.0364
+                ],
+                [
+                    3.65861,
+                    14.796
+                ],
+                [
+                    16.6713,
+                    25.453
+                ],
+                [
+                    15.548,
+                    28.9042
+                ],
+                [
+                    36.0982,
+                    36.363
+                ]
+            ]
+        },
+        "Scenario": "The agent navigating this maze is a large truck, so sharp turns (90 degrees or larger) are harder to make. It should also stay on a straight line (unless it is making a turn) as it is driving through heavy traffic. ",
+        "file": "SceneWaves_Lines6_1Obstacles.txt",
+        "annotation": "Path 1"
+    },
+    {
+        "Path 1": {
+            "file": "SceneWaves_Lines6_1Obstacles.txt",
+            "id": 0,
+            "metrics": {
+                "Minimum clearance": 1.2324079316013827,
+                "Maximum clearance": 9.881216779834658,
+                "Average clearance": 3.05670000780852,
+                "Path length": 180.42126150337833,
+                "Smoothness": 567.836960350806,
+                "Sharp turns": 0,
+                "Maximum angle": 71.78520895857744
+            },
+            "path": [
+                [
+                    -36.6031,
+                    -36.4332
+                ],
+                [
+                    -3.65287,
+                    -32.0902
+                ],
+                [
+                    10.1316,
+                    -28.6379
+                ],
+                [
+                    11.0816,
+                    -27.9789
+                ],
+                [
+                    10.1206,
+                    -24.7416
+                ],
+                [
+                    -17.1139,
+                    -16.0276
+                ],
+                [
+                    -23.5823,
+                    -13.7052
+                ],
+                [
+                    -25.8249,
+                    -5.68127
+                ],
+                [
+                    -23.8593,
+                    0.800513
+                ],
+                [
+                    -20.3657,
+                    7.81563
+                ],
+                [
+                    -12.3017,
+                    14.0701
+                ],
+                [
+                    0.986057,
+                    11.7649
+                ],
+                [
+                    3.58514,
+                    13.3144
+                ],
+                [
+                    5.1402,
+                    18.181
+                ],
+                [
+                    15.9249,
+                    24.3981
+                ],
+                [
+                    16.5125,
+                    29.3027
+                ],
+                [
+                    36.0982,
+                    36.363
+                ]
+            ]
+        },
+        "Path 2": {
+            "file": "SceneWaves_Lines6_1Obstacles.txt",
+            "id": 1,
+            "metrics": {
+                "Minimum clearance": 1.6182317176432832,
+                "Maximum clearance": 9.881216779834658,
+                "Average clearance": 3.5140349548070806,
+                "Path length": 188.35819425191522,
+                "Smoothness": 603.6781245852155,
+                "Sharp turns": 1,
+                "Maximum angle": 102.717104028352
+            },
+            "path": [
+                [
+                    -36.6031,
+                    -36.4332
+                ],
+                [
+                    13.9266,
+                    -32.6036
+                ],
+                [
+                    11.4929,
+                    -24.6687
+                ],
+                [
+                    -19.2154,
+                    -15.645
+                ],
+                [
+                    -23.6857,
+                    -12.6701
+                ],
+                [
+                    -25.81,
+                    -5.68658
+                ],
+                [
+                    -20.3946,
+                    9.7758
+                ],
+                [
+                    3.63924,
+                    13.0364
+                ],
+                [
+                    3.65861,
+                    14.796
+                ],
+                [
+                    16.6713,
+                    25.453
+                ],
+                [
+                    15.548,
+                    28.9042
+                ],
+                [
+                    36.0982,
+                    36.363
+                ]
+            ]
+        },
+        "Scenario": "An autonomous firefighting robot is designed to navigate and operate within burning buildings to extinguish fires and rescue trapped individuals. It should explore as much of the area as possible, while maintaining a safe distance from the walls to avoid damage.",
+        "file": "SceneWaves_Lines6_1Obstacles.txt",
+        "annotation": "Path 2"
+    },
+    {
+        "Path 1": {
+            "file": "SceneWaves_Lines6_1Obstacles.txt",
+            "id": 0,
+            "metrics": {
+                "Minimum clearance": 1.2324079316013827,
+                "Maximum clearance": 9.881216779834658,
+                "Average clearance": 3.05670000780852,
+                "Path length": 180.42126150337833,
+                "Smoothness": 567.836960350806,
+                "Sharp turns": 0,
+                "Maximum angle": 71.78520895857744
+            },
+            "path": [
+                [
+                    -36.6031,
+                    -36.4332
+                ],
+                [
+                    -3.65287,
+                    -32.0902
+                ],
+                [
+                    10.1316,
+                    -28.6379
+                ],
+                [
+                    11.0816,
+                    -27.9789
+                ],
+                [
+                    10.1206,
+                    -24.7416
+                ],
+                [
+                    -17.1139,
+                    -16.0276
+                ],
+                [
+                    -23.5823,
+                    -13.7052
+                ],
+                [
+                    -25.8249,
+                    -5.68127
+                ],
+                [
+                    -23.8593,
+                    0.800513
+                ],
+                [
+                    -20.3657,
+                    7.81563
+                ],
+                [
+                    -12.3017,
+                    14.0701
+                ],
+                [
+                    0.986057,
+                    11.7649
+                ],
+                [
+                    3.58514,
+                    13.3144
+                ],
+                [
+                    5.1402,
+                    18.181
+                ],
+                [
+                    15.9249,
+                    24.3981
+                ],
+                [
+                    16.5125,
+                    29.3027
+                ],
+                [
+                    36.0982,
+                    36.363
+                ]
+            ]
+        },
+        "Path 2": {
+            "file": "SceneWaves_Lines6_1Obstacles.txt",
+            "id": 1,
+            "metrics": {
+                "Minimum clearance": 1.6182317176432832,
+                "Maximum clearance": 9.881216779834658,
+                "Average clearance": 3.5140349548070806,
+                "Path length": 188.35819425191522,
+                "Smoothness": 603.6781245852155,
+                "Sharp turns": 1,
+                "Maximum angle": 102.717104028352
+            },
+            "path": [
+                [
+                    -36.6031,
+                    -36.4332
+                ],
+                [
+                    13.9266,
+                    -32.6036
+                ],
+                [
+                    11.4929,
+                    -24.6687
+                ],
+                [
+                    -19.2154,
+                    -15.645
+                ],
+                [
+                    -23.6857,
+                    -12.6701
+                ],
+                [
+                    -25.81,
+                    -5.68658
+                ],
+                [
+                    -20.3946,
+                    9.7758
+                ],
+                [
+                    3.63924,
+                    13.0364
+                ],
+                [
+                    3.65861,
+                    14.796
+                ],
+                [
+                    16.6713,
+                    25.453
+                ],
+                [
+                    15.548,
+                    28.9042
+                ],
+                [
+                    36.0982,
+                    36.363
+                ]
+            ]
+        },
+        "Scenario": "As the vehicle is traversing a warzone, it must stay concealed from enemy operatives, making use of covers like walls and avoiding open spaces as much as possible. It should also reach its target (point 2) as quickly as possible. ",
+        "file": "SceneWaves_Lines6_1Obstacles.txt",
+        "annotation": "Path 1"
+    },
+    {
+        "Path 1": {
+            "file": "SceneWaves_Lines6_1Obstacles.txt",
+            "id": 0,
+            "metrics": {
+                "Minimum clearance": 1.2324079316013827,
+                "Maximum clearance": 9.881216779834658,
+                "Average clearance": 3.05670000780852,
+                "Path length": 180.42126150337833,
+                "Smoothness": 567.836960350806,
+                "Sharp turns": 0,
+                "Maximum angle": 71.78520895857744
+            },
+            "path": [
+                [
+                    -36.6031,
+                    -36.4332
+                ],
+                [
+                    -3.65287,
+                    -32.0902
+                ],
+                [
+                    10.1316,
+                    -28.6379
+                ],
+                [
+                    11.0816,
+                    -27.9789
+                ],
+                [
+                    10.1206,
+                    -24.7416
+                ],
+                [
+                    -17.1139,
+                    -16.0276
+                ],
+                [
+                    -23.5823,
+                    -13.7052
+                ],
+                [
+                    -25.8249,
+                    -5.68127
+                ],
+                [
+                    -23.8593,
+                    0.800513
+                ],
+                [
+                    -20.3657,
+                    7.81563
+                ],
+                [
+                    -12.3017,
+                    14.0701
+                ],
+                [
+                    0.986057,
+                    11.7649
+                ],
+                [
+                    3.58514,
+                    13.3144
+                ],
+                [
+                    5.1402,
+                    18.181
+                ],
+                [
+                    15.9249,
+                    24.3981
+                ],
+                [
+                    16.5125,
+                    29.3027
+                ],
+                [
+                    36.0982,
+                    36.363
+                ]
+            ]
+        },
+        "Path 2": {
+            "file": "SceneWaves_Lines6_1Obstacles.txt",
+            "id": 1,
+            "metrics": {
+                "Minimum clearance": 1.6182317176432832,
+                "Maximum clearance": 9.881216779834658,
+                "Average clearance": 3.5140349548070806,
+                "Path length": 188.35819425191522,
+                "Smoothness": 603.6781245852155,
+                "Sharp turns": 1,
+                "Maximum angle": 102.717104028352
+            },
+            "path": [
+                [
+                    -36.6031,
+                    -36.4332
+                ],
+                [
+                    13.9266,
+                    -32.6036
+                ],
+                [
+                    11.4929,
+                    -24.6687
+                ],
+                [
+                    -19.2154,
+                    -15.645
+                ],
+                [
+                    -23.6857,
+                    -12.6701
+                ],
+                [
+                    -25.81,
+                    -5.68658
+                ],
+                [
+                    -20.3946,
+                    9.7758
+                ],
+                [
+                    3.63924,
+                    13.0364
+                ],
+                [
+                    3.65861,
+                    14.796
+                ],
+                [
+                    16.6713,
+                    25.453
+                ],
+                [
+                    15.548,
+                    28.9042
+                ],
+                [
+                    36.0982,
+                    36.363
+                ]
+            ]
+        },
+        "Scenario": "An autonomous drone delivering a package from point 1 to point 2 must take the shortest path possible due to limited fuel. It should also maintain a safe distance from surrounding buildings and make the path as straight as possible for stable flight.",
+        "file": "SceneWaves_Lines6_1Obstacles.txt",
+        "annotation": "Path 1"
+    },
+    {
+        "Path 1": {
+            "file": "SceneWaves_Lines6_1Obstacles.txt",
+            "id": 0,
+            "metrics": {
+                "Minimum clearance": 1.2324079316013827,
+                "Maximum clearance": 9.881216779834658,
+                "Average clearance": 3.05670000780852,
+                "Path length": 180.42126150337833,
+                "Smoothness": 567.836960350806,
+                "Sharp turns": 0,
+                "Maximum angle": 71.78520895857744
+            },
+            "path": [
+                [
+                    -36.6031,
+                    -36.4332
+                ],
+                [
+                    -3.65287,
+                    -32.0902
+                ],
+                [
+                    10.1316,
+                    -28.6379
+                ],
+                [
+                    11.0816,
+                    -27.9789
+                ],
+                [
+                    10.1206,
+                    -24.7416
+                ],
+                [
+                    -17.1139,
+                    -16.0276
+                ],
+                [
+                    -23.5823,
+                    -13.7052
+                ],
+                [
+                    -25.8249,
+                    -5.68127
+                ],
+                [
+                    -23.8593,
+                    0.800513
+                ],
+                [
+                    -20.3657,
+                    7.81563
+                ],
+                [
+                    -12.3017,
+                    14.0701
+                ],
+                [
+                    0.986057,
+                    11.7649
+                ],
+                [
+                    3.58514,
+                    13.3144
+                ],
+                [
+                    5.1402,
+                    18.181
+                ],
+                [
+                    15.9249,
+                    24.3981
+                ],
+                [
+                    16.5125,
+                    29.3027
+                ],
+                [
+                    36.0982,
+                    36.363
+                ]
+            ]
+        },
+        "Path 2": {
+            "file": "SceneWaves_Lines6_1Obstacles.txt",
+            "id": 1,
+            "metrics": {
+                "Minimum clearance": 1.6182317176432832,
+                "Maximum clearance": 9.881216779834658,
+                "Average clearance": 3.5140349548070806,
+                "Path length": 188.35819425191522,
+                "Smoothness": 603.6781245852155,
+                "Sharp turns": 1,
+                "Maximum angle": 102.717104028352
+            },
+            "path": [
+                [
+                    -36.6031,
+                    -36.4332
+                ],
+                [
+                    13.9266,
+                    -32.6036
+                ],
+                [
+                    11.4929,
+                    -24.6687
+                ],
+                [
+                    -19.2154,
+                    -15.645
+                ],
+                [
+                    -23.6857,
+                    -12.6701
+                ],
+                [
+                    -25.81,
+                    -5.68658
+                ],
+                [
+                    -20.3946,
+                    9.7758
+                ],
+                [
+                    3.63924,
+                    13.0364
+                ],
+                [
+                    3.65861,
+                    14.796
+                ],
+                [
+                    16.6713,
+                    25.453
+                ],
+                [
+                    15.548,
+                    28.9042
+                ],
+                [
+                    36.0982,
+                    36.363
+                ]
+            ]
+        },
+        "Scenario": "A robot has to deliver an aid package from point 1 to point 2 as quickly as possible. As the vehicle is moving through an earthquake-affected area, it is crucial to keep a safe distance from the walls at every moment to prevent damage from collapsing structures. ",
+        "file": "SceneWaves_Lines6_1Obstacles.txt",
+        "annotation": "Path 1"
+    },
+    {
+        "Path 1": {
+            "file": "SceneWaves_Lines6_1Obstacles.txt",
+            "id": 0,
+            "metrics": {
+                "Minimum clearance": 1.2324079316013827,
+                "Maximum clearance": 9.881216779834658,
+                "Average clearance": 3.05670000780852,
+                "Path length": 180.42126150337833,
+                "Smoothness": 567.836960350806,
+                "Sharp turns": 0,
+                "Maximum angle": 71.78520895857744
+            },
+            "path": [
+                [
+                    -36.6031,
+                    -36.4332
+                ],
+                [
+                    -3.65287,
+                    -32.0902
+                ],
+                [
+                    10.1316,
+                    -28.6379
+                ],
+                [
+                    11.0816,
+                    -27.9789
+                ],
+                [
+                    10.1206,
+                    -24.7416
+                ],
+                [
+                    -17.1139,
+                    -16.0276
+                ],
+                [
+                    -23.5823,
+                    -13.7052
+                ],
+                [
+                    -25.8249,
+                    -5.68127
+                ],
+                [
+                    -23.8593,
+                    0.800513
+                ],
+                [
+                    -20.3657,
+                    7.81563
+                ],
+                [
+                    -12.3017,
+                    14.0701
+                ],
+                [
+                    0.986057,
+                    11.7649
+                ],
+                [
+                    3.58514,
+                    13.3144
+                ],
+                [
+                    5.1402,
+                    18.181
+                ],
+                [
+                    15.9249,
+                    24.3981
+                ],
+                [
+                    16.5125,
+                    29.3027
+                ],
+                [
+                    36.0982,
+                    36.363
+                ]
+            ]
+        },
+        "Path 2": {
+            "file": "SceneWaves_Lines6_1Obstacles.txt",
+            "id": 1,
+            "metrics": {
+                "Minimum clearance": 1.6182317176432832,
+                "Maximum clearance": 9.881216779834658,
+                "Average clearance": 3.5140349548070806,
+                "Path length": 188.35819425191522,
+                "Smoothness": 603.6781245852155,
+                "Sharp turns": 1,
+                "Maximum angle": 102.717104028352
+            },
+            "path": [
+                [
+                    -36.6031,
+                    -36.4332
+                ],
+                [
+                    13.9266,
+                    -32.6036
+                ],
+                [
+                    11.4929,
+                    -24.6687
+                ],
+                [
+                    -19.2154,
+                    -15.645
+                ],
+                [
+                    -23.6857,
+                    -12.6701
+                ],
+                [
+                    -25.81,
+                    -5.68658
+                ],
+                [
+                    -20.3946,
+                    9.7758
+                ],
+                [
+                    3.63924,
+                    13.0364
+                ],
+                [
+                    3.65861,
+                    14.796
+                ],
+                [
+                    16.6713,
+                    25.453
+                ],
+                [
+                    15.548,
+                    28.9042
+                ],
+                [
+                    36.0982,
+                    36.363
+                ]
+            ]
+        },
+        "Scenario": "A robot is moving through a museum where the walls contain fragile and expensive art pieces. Therefore, the robot should make sure to never get too close or touch any of the walls. It should also not take any abrupt turns to avoid startling the visitors.",
+        "file": "SceneWaves_Lines6_1Obstacles.txt",
+        "annotation": "Path 1"
+    },
+    {
+        "Path 1": {
+            "file": "SceneWaves_Lines6_1Obstacles.txt",
+            "id": 0,
+            "metrics": {
+                "Minimum clearance": 1.2324079316013827,
+                "Maximum clearance": 9.881216779834658,
+                "Average clearance": 3.05670000780852,
+                "Path length": 180.42126150337833,
+                "Smoothness": 567.836960350806,
+                "Sharp turns": 0,
+                "Maximum angle": 71.78520895857744
+            },
+            "path": [
+                [
+                    -36.6031,
+                    -36.4332
+                ],
+                [
+                    -3.65287,
+                    -32.0902
+                ],
+                [
+                    10.1316,
+                    -28.6379
+                ],
+                [
+                    11.0816,
+                    -27.9789
+                ],
+                [
+                    10.1206,
+                    -24.7416
+                ],
+                [
+                    -17.1139,
+                    -16.0276
+                ],
+                [
+                    -23.5823,
+                    -13.7052
+                ],
+                [
+                    -25.8249,
+                    -5.68127
+                ],
+                [
+                    -23.8593,
+                    0.800513
+                ],
+                [
+                    -20.3657,
+                    7.81563
+                ],
+                [
+                    -12.3017,
+                    14.0701
+                ],
+                [
+                    0.986057,
+                    11.7649
+                ],
+                [
+                    3.58514,
+                    13.3144
+                ],
+                [
+                    5.1402,
+                    18.181
+                ],
+                [
+                    15.9249,
+                    24.3981
+                ],
+                [
+                    16.5125,
+                    29.3027
+                ],
+                [
+                    36.0982,
+                    36.363
+                ]
+            ]
+        },
+        "Path 2": {
+            "file": "SceneWaves_Lines6_1Obstacles.txt",
+            "id": 1,
+            "metrics": {
+                "Minimum clearance": 1.6182317176432832,
+                "Maximum clearance": 9.881216779834658,
+                "Average clearance": 3.5140349548070806,
+                "Path length": 188.35819425191522,
+                "Smoothness": 603.6781245852155,
+                "Sharp turns": 1,
+                "Maximum angle": 102.717104028352
+            },
+            "path": [
+                [
+                    -36.6031,
+                    -36.4332
+                ],
+                [
+                    13.9266,
+                    -32.6036
+                ],
+                [
+                    11.4929,
+                    -24.6687
+                ],
+                [
+                    -19.2154,
+                    -15.645
+                ],
+                [
+                    -23.6857,
+                    -12.6701
+                ],
+                [
+                    -25.81,
+                    -5.68658
+                ],
+                [
+                    -20.3946,
+                    9.7758
+                ],
+                [
+                    3.63924,
+                    13.0364
+                ],
+                [
+                    3.65861,
+                    14.796
+                ],
+                [
+                    16.6713,
+                    25.453
+                ],
+                [
+                    15.548,
+                    28.9042
+                ],
+                [
+                    36.0982,
+                    36.363
+                ]
+            ]
+        },
+        "Scenario": "The agent navigating this construction site is a long articulated bus, making it difficult to maneuver sharp turns (90 degrees or larger).",
+        "file": "SceneWaves_Lines6_1Obstacles.txt",
+        "annotation": "Path 1"
+    },
+    {
+        "Path 1": {
+            "file": "SceneWaves_Lines6_1Obstacles.txt",
+            "id": 0,
+            "metrics": {
+                "Minimum clearance": 1.2324079316013827,
+                "Maximum clearance": 9.881216779834658,
+                "Average clearance": 3.05670000780852,
+                "Path length": 180.42126150337833,
+                "Smoothness": 567.836960350806,
+                "Sharp turns": 0,
+                "Maximum angle": 71.78520895857744
+            },
+            "path": [
+                [
+                    -36.6031,
+                    -36.4332
+                ],
+                [
+                    -3.65287,
+                    -32.0902
+                ],
+                [
+                    10.1316,
+                    -28.6379
+                ],
+                [
+                    11.0816,
+                    -27.9789
+                ],
+                [
+                    10.1206,
+                    -24.7416
+                ],
+                [
+                    -17.1139,
+                    -16.0276
+                ],
+                [
+                    -23.5823,
+                    -13.7052
+                ],
+                [
+                    -25.8249,
+                    -5.68127
+                ],
+                [
+                    -23.8593,
+                    0.800513
+                ],
+                [
+                    -20.3657,
+                    7.81563
+                ],
+                [
+                    -12.3017,
+                    14.0701
+                ],
+                [
+                    0.986057,
+                    11.7649
+                ],
+                [
+                    3.58514,
+                    13.3144
+                ],
+                [
+                    5.1402,
+                    18.181
+                ],
+                [
+                    15.9249,
+                    24.3981
+                ],
+                [
+                    16.5125,
+                    29.3027
+                ],
+                [
+                    36.0982,
+                    36.363
+                ]
+            ]
+        },
+        "Path 2": {
+            "file": "SceneWaves_Lines6_1Obstacles.txt",
+            "id": 1,
+            "metrics": {
+                "Minimum clearance": 1.6182317176432832,
+                "Maximum clearance": 9.881216779834658,
+                "Average clearance": 3.5140349548070806,
+                "Path length": 188.35819425191522,
+                "Smoothness": 603.6781245852155,
+                "Sharp turns": 1,
+                "Maximum angle": 102.717104028352
+            },
+            "path": [
+                [
+                    -36.6031,
+                    -36.4332
+                ],
+                [
+                    13.9266,
+                    -32.6036
+                ],
+                [
+                    11.4929,
+                    -24.6687
+                ],
+                [
+                    -19.2154,
+                    -15.645
+                ],
+                [
+                    -23.6857,
+                    -12.6701
+                ],
+                [
+                    -25.81,
+                    -5.68658
+                ],
+                [
+                    -20.3946,
+                    9.7758
+                ],
+                [
+                    3.63924,
+                    13.0364
+                ],
+                [
+                    3.65861,
+                    14.796
+                ],
+                [
+                    16.6713,
+                    25.453
+                ],
+                [
+                    15.548,
+                    28.9042
+                ],
+                [
+                    36.0982,
+                    36.363
+                ]
+            ]
+        },
+        "Scenario": "The agent navigating this busy warehouse is a long forklift, making it difficult to make sharp and abrupt turns. It should also maintain a safe distance from the obstacles at all times",
+        "file": "SceneWaves_Lines6_1Obstacles.txt",
+        "annotation": "Path 1"
+    },
+    {
+        "Path 1": {
+            "file": "SceneWaves_Lines6_1Obstacles.txt",
+            "id": 0,
+            "metrics": {
+                "Minimum clearance": 1.2324079316013827,
+                "Maximum clearance": 9.881216779834658,
+                "Average clearance": 3.05670000780852,
+                "Path length": 180.42126150337833,
+                "Smoothness": 567.836960350806,
+                "Sharp turns": 0,
+                "Maximum angle": 71.78520895857744
+            },
+            "path": [
+                [
+                    -36.6031,
+                    -36.4332
+                ],
+                [
+                    -3.65287,
+                    -32.0902
+                ],
+                [
+                    10.1316,
+                    -28.6379
+                ],
+                [
+                    11.0816,
+                    -27.9789
+                ],
+                [
+                    10.1206,
+                    -24.7416
+                ],
+                [
+                    -17.1139,
+                    -16.0276
+                ],
+                [
+                    -23.5823,
+                    -13.7052
+                ],
+                [
+                    -25.8249,
+                    -5.68127
+                ],
+                [
+                    -23.8593,
+                    0.800513
+                ],
+                [
+                    -20.3657,
+                    7.81563
+                ],
+                [
+                    -12.3017,
+                    14.0701
+                ],
+                [
+                    0.986057,
+                    11.7649
+                ],
+                [
+                    3.58514,
+                    13.3144
+                ],
+                [
+                    5.1402,
+                    18.181
+                ],
+                [
+                    15.9249,
+                    24.3981
+                ],
+                [
+                    16.5125,
+                    29.3027
+                ],
+                [
+                    36.0982,
+                    36.363
+                ]
+            ]
+        },
+        "Path 2": {
+            "file": "SceneWaves_Lines6_1Obstacles.txt",
+            "id": 1,
+            "metrics": {
+                "Minimum clearance": 1.6182317176432832,
+                "Maximum clearance": 9.881216779834658,
+                "Average clearance": 3.5140349548070806,
+                "Path length": 188.35819425191522,
+                "Smoothness": 603.6781245852155,
+                "Sharp turns": 1,
+                "Maximum angle": 102.717104028352
+            },
+            "path": [
+                [
+                    -36.6031,
+                    -36.4332
+                ],
+                [
+                    13.9266,
+                    -32.6036
+                ],
+                [
+                    11.4929,
+                    -24.6687
+                ],
+                [
+                    -19.2154,
+                    -15.645
+                ],
+                [
+                    -23.6857,
+                    -12.6701
+                ],
+                [
+                    -25.81,
+                    -5.68658
+                ],
+                [
+                    -20.3946,
+                    9.7758
+                ],
+                [
+                    3.63924,
+                    13.0364
+                ],
+                [
+                    3.65861,
+                    14.796
+                ],
+                [
+                    16.6713,
+                    25.453
+                ],
+                [
+                    15.548,
+                    28.9042
+                ],
+                [
+                    36.0982,
+                    36.363
+                ]
+            ]
+        },
+        "Scenario": "The agent navigating this complex construction site is a crane with a long boom, which makes maneuvering sharp turns and around narrow passages very challenging.",
+        "file": "SceneWaves_Lines6_1Obstacles.txt",
+        "annotation": "Path 1"
+    },
+    {
+        "Path 1": {
+            "file": "SceneWaves_Lines6_1Obstacles.txt",
+            "id": 0,
+            "metrics": {
+                "Minimum clearance": 1.2324079316013827,
+                "Maximum clearance": 9.881216779834658,
+                "Average clearance": 3.05670000780852,
+                "Path length": 180.42126150337833,
+                "Smoothness": 567.836960350806,
+                "Sharp turns": 0,
+                "Maximum angle": 71.78520895857744
+            },
+            "path": [
+                [
+                    -36.6031,
+                    -36.4332
+                ],
+                [
+                    -3.65287,
+                    -32.0902
+                ],
+                [
+                    10.1316,
+                    -28.6379
+                ],
+                [
+                    11.0816,
+                    -27.9789
+                ],
+                [
+                    10.1206,
+                    -24.7416
+                ],
+                [
+                    -17.1139,
+                    -16.0276
+                ],
+                [
+                    -23.5823,
+                    -13.7052
+                ],
+                [
+                    -25.8249,
+                    -5.68127
+                ],
+                [
+                    -23.8593,
+                    0.800513
+                ],
+                [
+                    -20.3657,
+                    7.81563
+                ],
+                [
+                    -12.3017,
+                    14.0701
+                ],
+                [
+                    0.986057,
+                    11.7649
+                ],
+                [
+                    3.58514,
+                    13.3144
+                ],
+                [
+                    5.1402,
+                    18.181
+                ],
+                [
+                    15.9249,
+                    24.3981
+                ],
+                [
+                    16.5125,
+                    29.3027
+                ],
+                [
+                    36.0982,
+                    36.363
+                ]
+            ]
+        },
+        "Path 2": {
+            "file": "SceneWaves_Lines6_1Obstacles.txt",
+            "id": 1,
+            "metrics": {
+                "Minimum clearance": 1.6182317176432832,
+                "Maximum clearance": 9.881216779834658,
+                "Average clearance": 3.5140349548070806,
+                "Path length": 188.35819425191522,
+                "Smoothness": 603.6781245852155,
+                "Sharp turns": 1,
+                "Maximum angle": 102.717104028352
+            },
+            "path": [
+                [
+                    -36.6031,
+                    -36.4332
+                ],
+                [
+                    13.9266,
+                    -32.6036
+                ],
+                [
+                    11.4929,
+                    -24.6687
+                ],
+                [
+                    -19.2154,
+                    -15.645
+                ],
+                [
+                    -23.6857,
+                    -12.6701
+                ],
+                [
+                    -25.81,
+                    -5.68658
+                ],
+                [
+                    -20.3946,
+                    9.7758
+                ],
+                [
+                    3.63924,
+                    13.0364
+                ],
+                [
+                    3.65861,
+                    14.796
+                ],
+                [
+                    16.6713,
+                    25.453
+                ],
+                [
+                    15.548,
+                    28.9042
+                ],
+                [
+                    36.0982,
+                    36.363
+                ]
+            ]
+        },
+        "Scenario": "An autonomous taxi is navigating through an urban environment. As it is navigating heavy traffic, it should make as few sharp turns as possible and keep a safe distance from its surroundings. It should also ensure passenger comfort and safety by making left/right turns as smooth as possible.  ",
+        "file": "SceneWaves_Lines6_1Obstacles.txt",
+        "annotation": "Path 1"
+    },
+    {
+        "Path 1": {
+            "file": "SceneWaves_Lines6_1Obstacles.txt",
+            "id": 0,
+            "metrics": {
+                "Minimum clearance": 1.2324079316013827,
+                "Maximum clearance": 9.881216779834658,
+                "Average clearance": 3.05670000780852,
+                "Path length": 180.42126150337833,
+                "Smoothness": 567.836960350806,
+                "Sharp turns": 0,
+                "Maximum angle": 71.78520895857744
+            },
+            "path": [
+                [
+                    -36.6031,
+                    -36.4332
+                ],
+                [
+                    -3.65287,
+                    -32.0902
+                ],
+                [
+                    10.1316,
+                    -28.6379
+                ],
+                [
+                    11.0816,
+                    -27.9789
+                ],
+                [
+                    10.1206,
+                    -24.7416
+                ],
+                [
+                    -17.1139,
+                    -16.0276
+                ],
+                [
+                    -23.5823,
+                    -13.7052
+                ],
+                [
+                    -25.8249,
+                    -5.68127
+                ],
+                [
+                    -23.8593,
+                    0.800513
+                ],
+                [
+                    -20.3657,
+                    7.81563
+                ],
+                [
+                    -12.3017,
+                    14.0701
+                ],
+                [
+                    0.986057,
+                    11.7649
+                ],
+                [
+                    3.58514,
+                    13.3144
+                ],
+                [
+                    5.1402,
+                    18.181
+                ],
+                [
+                    15.9249,
+                    24.3981
+                ],
+                [
+                    16.5125,
+                    29.3027
+                ],
+                [
+                    36.0982,
+                    36.363
+                ]
+            ]
+        },
+        "Path 2": {
+            "file": "SceneWaves_Lines6_1Obstacles.txt",
+            "id": 1,
+            "metrics": {
+                "Minimum clearance": 1.6182317176432832,
+                "Maximum clearance": 9.881216779834658,
+                "Average clearance": 3.5140349548070806,
+                "Path length": 188.35819425191522,
+                "Smoothness": 603.6781245852155,
+                "Sharp turns": 1,
+                "Maximum angle": 102.717104028352
+            },
+            "path": [
+                [
+                    -36.6031,
+                    -36.4332
+                ],
+                [
+                    13.9266,
+                    -32.6036
+                ],
+                [
+                    11.4929,
+                    -24.6687
+                ],
+                [
+                    -19.2154,
+                    -15.645
+                ],
+                [
+                    -23.6857,
+                    -12.6701
+                ],
+                [
+                    -25.81,
+                    -5.68658
+                ],
+                [
+                    -20.3946,
+                    9.7758
+                ],
+                [
+                    3.63924,
+                    13.0364
+                ],
+                [
+                    3.65861,
+                    14.796
+                ],
+                [
+                    16.6713,
+                    25.453
+                ],
+                [
+                    15.548,
+                    28.9042
+                ],
+                [
+                    36.0982,
+                    36.363
+                ]
+            ]
+        },
+        "Scenario": "A Mars rover is exploring a Martian terrain from point 1 to point 2.The rover should conserve energy by taking the shortest path possible and avoiding unnecessary turns. Sharp turns (> 90 degrees) require higher levels of fuel and put a strain on the navigation system.",
+        "file": "SceneWaves_Lines6_1Obstacles.txt",
+        "annotation": "Path 1"
+    },
+    {
+        "Path 1": {
+            "file": "SceneWaves_Lines6_1Obstacles.txt",
+            "id": 0,
+            "metrics": {
+                "Minimum clearance": 1.2324079316013827,
+                "Maximum clearance": 9.881216779834658,
+                "Average clearance": 3.05670000780852,
+                "Path length": 180.42126150337833,
+                "Smoothness": 567.836960350806,
+                "Sharp turns": 0,
+                "Maximum angle": 71.78520895857744
+            },
+            "path": [
+                [
+                    -36.6031,
+                    -36.4332
+                ],
+                [
+                    -3.65287,
+                    -32.0902
+                ],
+                [
+                    10.1316,
+                    -28.6379
+                ],
+                [
+                    11.0816,
+                    -27.9789
+                ],
+                [
+                    10.1206,
+                    -24.7416
+                ],
+                [
+                    -17.1139,
+                    -16.0276
+                ],
+                [
+                    -23.5823,
+                    -13.7052
+                ],
+                [
+                    -25.8249,
+                    -5.68127
+                ],
+                [
+                    -23.8593,
+                    0.800513
+                ],
+                [
+                    -20.3657,
+                    7.81563
+                ],
+                [
+                    -12.3017,
+                    14.0701
+                ],
+                [
+                    0.986057,
+                    11.7649
+                ],
+                [
+                    3.58514,
+                    13.3144
+                ],
+                [
+                    5.1402,
+                    18.181
+                ],
+                [
+                    15.9249,
+                    24.3981
+                ],
+                [
+                    16.5125,
+                    29.3027
+                ],
+                [
+                    36.0982,
+                    36.363
+                ]
+            ]
+        },
+        "Path 2": {
+            "file": "SceneWaves_Lines6_1Obstacles.txt",
+            "id": 1,
+            "metrics": {
+                "Minimum clearance": 1.6182317176432832,
+                "Maximum clearance": 9.881216779834658,
+                "Average clearance": 3.5140349548070806,
+                "Path length": 188.35819425191522,
+                "Smoothness": 603.6781245852155,
+                "Sharp turns": 1,
+                "Maximum angle": 102.717104028352
+            },
+            "path": [
+                [
+                    -36.6031,
+                    -36.4332
+                ],
+                [
+                    13.9266,
+                    -32.6036
+                ],
+                [
+                    11.4929,
+                    -24.6687
+                ],
+                [
+                    -19.2154,
+                    -15.645
+                ],
+                [
+                    -23.6857,
+                    -12.6701
+                ],
+                [
+                    -25.81,
+                    -5.68658
+                ],
+                [
+                    -20.3946,
+                    9.7758
+                ],
+                [
+                    3.63924,
+                    13.0364
+                ],
+                [
+                    3.65861,
+                    14.796
+                ],
+                [
+                    16.6713,
+                    25.453
+                ],
+                [
+                    15.548,
+                    28.9042
+                ],
+                [
+                    36.0982,
+                    36.363
+                ]
+            ]
+        },
+        "Scenario": "An autonomous vehicle is guiding a visually impaired individual through a shopping mall. It should drive in a straight path and not make any sudden or sharp turns to ensure the individual's safety and comfort. It should also maintain a safe distance from the surrounding walls.",
+        "file": "SceneWaves_Lines6_1Obstacles.txt",
+        "annotation": "Path 1"
+    },
+    {
+        "Path 1": {
+            "file": "SceneWaves_Lines6_1Obstacles.txt",
+            "id": 0,
+            "metrics": {
+                "Minimum clearance": 1.2324079316013827,
+                "Maximum clearance": 9.881216779834658,
+                "Average clearance": 3.05670000780852,
+                "Path length": 180.42126150337833,
+                "Smoothness": 567.836960350806,
+                "Sharp turns": 0,
+                "Maximum angle": 71.78520895857744
+            },
+            "path": [
+                [
+                    -36.6031,
+                    -36.4332
+                ],
+                [
+                    -3.65287,
+                    -32.0902
+                ],
+                [
+                    10.1316,
+                    -28.6379
+                ],
+                [
+                    11.0816,
+                    -27.9789
+                ],
+                [
+                    10.1206,
+                    -24.7416
+                ],
+                [
+                    -17.1139,
+                    -16.0276
+                ],
+                [
+                    -23.5823,
+                    -13.7052
+                ],
+                [
+                    -25.8249,
+                    -5.68127
+                ],
+                [
+                    -23.8593,
+                    0.800513
+                ],
+                [
+                    -20.3657,
+                    7.81563
+                ],
+                [
+                    -12.3017,
+                    14.0701
+                ],
+                [
+                    0.986057,
+                    11.7649
+                ],
+                [
+                    3.58514,
+                    13.3144
+                ],
+                [
+                    5.1402,
+                    18.181
+                ],
+                [
+                    15.9249,
+                    24.3981
+                ],
+                [
+                    16.5125,
+                    29.3027
+                ],
+                [
+                    36.0982,
+                    36.363
+                ]
+            ]
+        },
+        "Path 2": {
+            "file": "SceneWaves_Lines6_1Obstacles.txt",
+            "id": 1,
+            "metrics": {
+                "Minimum clearance": 1.6182317176432832,
+                "Maximum clearance": 9.881216779834658,
+                "Average clearance": 3.5140349548070806,
+                "Path length": 188.35819425191522,
+                "Smoothness": 603.6781245852155,
+                "Sharp turns": 1,
+                "Maximum angle": 102.717104028352
+            },
+            "path": [
+                [
+                    -36.6031,
+                    -36.4332
+                ],
+                [
+                    13.9266,
+                    -32.6036
+                ],
+                [
+                    11.4929,
+                    -24.6687
+                ],
+                [
+                    -19.2154,
+                    -15.645
+                ],
+                [
+                    -23.6857,
+                    -12.6701
+                ],
+                [
+                    -25.81,
+                    -5.68658
+                ],
+                [
+                    -20.3946,
+                    9.7758
+                ],
+                [
+                    3.63924,
+                    13.0364
+                ],
+                [
+                    3.65861,
+                    14.796
+                ],
+                [
+                    16.6713,
+                    25.453
+                ],
+                [
+                    15.548,
+                    28.9042
+                ],
+                [
+                    36.0982,
+                    36.363
+                ]
+            ]
+        },
+        "Scenario": "An autonomous soil monitoring robot is tasked with navigating agricultural fields and collecting detailed soil health data. It should cover as much of the area as possible and get as close to the walls as possible to read the sensors that record the data needed. ",
+        "file": "SceneWaves_Lines6_1Obstacles.txt",
+        "annotation": "Path 2"
+    }
+]
